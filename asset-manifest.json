@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/redux-app-store/static/css/main.5cdfd59b.css",
+    "main.js": "/redux-app-store/static/js/main.b28d3232.js",
+    "index.html": "/redux-app-store/index.html",
+    "main.5cdfd59b.css.map": "/redux-app-store/static/css/main.5cdfd59b.css.map",
+    "main.b28d3232.js.map": "/redux-app-store/static/js/main.b28d3232.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5cdfd59b.css",
+    "static/js/main.b28d3232.js"
+  ]
+}
